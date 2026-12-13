@@ -424,7 +424,7 @@ No arbitrary path write is permitted.
 
 ### 10.2 Dependency Age Rule
 
-See `AGENT.md` Section 3 for the enforcement process and check scripts.
+See `AGENTS.md` Section 3 for the enforcement process and check scripts.
 
 ---
 
@@ -499,7 +499,7 @@ See `AGENT.md` Section 3 for the enforcement process and check scripts.
 │   └── ISSUE_TEMPLATE/
 │       ├── task.md
 │       └── bug.md
-├── AGENT.md                     # LLM instruction file (prerequisite)
+├── AGENTS.md                    # LLM instruction file (prerequisite)
 └── .gitignore
 ```
 
@@ -512,4 +512,4 @@ See `AGENT.md` Section 3 for the enforcement process and check scripts.
 | 1 | Rust crates for JSON + logging | `serde_json` + `tracing` + `tracing-appender` + `tracing-subscriber` |
 | 2 | Span tree virtualization | `@tanstack/virtual` with `measureElement` for variable row heights |
 | 3 | IPC strategy | Single payload — full `TraceView` in one `invoke()` call |
-| 4 | AGENT.md initialization timing | Prerequisite — ships in Phase 1 PR before any sprint begins |
+| 4 | AGENTS.md initialization timing | Prerequisite — ships in Phase 1 PR before any sprint begins |

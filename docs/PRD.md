@@ -141,8 +141,8 @@ Search operates within the currently loaded trace and its associated logs.
 
 ### 9.1 Supply-Chain Attack Mitigation
 - All Rust (`cargo`) dependencies must have been published to crates.io at least **7 days** before being added to the project
-- This is enforced as a documented process guideline in `AGENT.md`
-- `AGENT.md` includes a manual check script that queries the crates.io API for a crate's publish date before it is added to `Cargo.toml`
+- This is enforced as a documented process guideline in `AGENTS.md`
+- `AGENTS.md` includes a manual check script that queries the crates.io API for a crate's publish date before it is added to `Cargo.toml`
 - The same guideline applies to npm/pnpm frontend dependencies
 
 ### 9.2 Tauri Capability Model
@@ -170,7 +170,7 @@ Search operates within the currently loaded trace and its associated logs.
 │       │   └── NN-task-name.md
 │       └── rust-notes/ # Rust learning notes in Russian (gitignored)
 │           └── NN-task-name-notes.md
-├── AGENT.md            # Single authoritative agent instruction file
+├── AGENTS.md           # Single authoritative agent instruction file
 └── .gitignore          # Includes docs/sprint-*/rust-notes/
 ```
 
@@ -212,4 +212,4 @@ Each task file contains:
 1. Which Rust crates to use for JSON parsing (`serde_json`) and logging (`tracing` + `tracing-appender`)? Verify publish dates meet the 7-day rule before finalising.
 2. Should span tree virtualization be implemented via a Svelte virtual list library or a custom implementation? Evaluate available Svelte virtualization crates/packages.
 3. Tauri v2 IPC strategy: should the full parsed trace be sent to the frontend as one payload, or streamed in chunks for large files?
-4. Should `AGENT.md` be initialised as part of Sprint 1 Task 1, or as a prerequisite before any sprint begins?
+4. Should `AGENTS.md` be initialised as part of Sprint 1 Task 1, or as a prerequisite before any sprint begins?

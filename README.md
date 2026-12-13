@@ -47,7 +47,7 @@ cargo tauri dev
 │   ├── ARCHITECTURE.md  # Technical architecture
 │   └── sprint-N/    # Sprint task files
 ├── .githooks/        # Pre-commit security hooks
-└── AGENT.md          # LLM agent instructions
+└── AGENTS.md         # LLM agent instructions
 ```
 
 ---
@@ -115,10 +115,10 @@ the native file dialog and load the example trace directly from disk.
 
 - **[PRD](docs/PRD.md)** — problem statement, features, performance targets
 - **[Architecture](docs/ARCHITECTURE.md)** — technical design, data model, IPC contract, crate choices
-- **[AGENT.md](AGENT.md)** — instructions for LLM-assisted development workflow
+- **[AGENTS.md](AGENTS.md)** — instructions for LLM-assisted development workflow
 
 ---
 
 ## Security
 
-Pre-commit hooks automatically run `cargo audit` and `pnpm audit` when dependency files are staged. See [AGENT.md](AGENT.md) for the full dependency age policy (7-day rule for new crates and npm packages).
+Pre-commit hooks automatically run `cargo audit` and `pnpm audit` when dependency files are staged. See [AGENTS.md](AGENTS.md) for the full dependency age policy (7-day rule for new crates and npm packages).
