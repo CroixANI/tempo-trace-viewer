@@ -1,6 +1,15 @@
 overrides:
   serialize-javascript: ">=7.0.5"
+  minimatch: ">=11.0.8"
+  css-what: ">=8.1.0"
 allowBuilds:
   esbuild: true
   edgedriver: false
   geckodriver: false
+# glob 13 нужен mocha 12 (@wdio/mocha-framework): в glob 14 нет hasMagic, которым пользуется mocha.
+# Обе уязвимости касаются ignore-шаблонов glob на локальных путях dev-инструмента E2E.
+# Убрать, когда mocha перейдёт на исправленный glob.
+auditConfig:
+  ignoreGhsas:
+    - GHSA-qxr8-q827-836c
+    - GHSA-c6wh-w8c3-cv3g
